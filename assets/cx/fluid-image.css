@@ -1,0 +1,10 @@
+/* Fluid Image · cx-fluid-image */
+.cx-fluid-image-tela { position: absolute; z-index: 2; display: block; width: auto; height: auto; pointer-events: none; opacity: 0; }
+.cx-fluid-image.cx-fluid-image-ativo > .cx-fluid-image-tela { opacity: 1; }
+/* modo texto: o texto real fica no HTML, transparente, por baixo do desenho */
+.cx-fluid-image-ativo[data-modo="texto"], .cx-fluid-image-ativo[data-modo="texto"] * { color: transparent !important; -webkit-text-fill-color: transparent; }
+.cx-fluid-image-ativo[data-modo="texto"] ::selection { color: #fff; -webkit-text-fill-color: #fff; }
+/* modo imagem: a imagem fica por baixo (ocupa o espaço), o canvas desenha por cima */
+.cx-fluid-image:not([data-modo="texto"]) { overflow: hidden; }
+.cx-fluid-image:not([data-modo="texto"]) > .cx-fluid-image-tela { inset: 0 !important; width: 100%; height: 100%; }
+.cx-fluid-image-ativo:not([data-modo="texto"]) > img { visibility: hidden; }

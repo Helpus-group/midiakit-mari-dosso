@@ -1,0 +1,3 @@
+/* Ferrofluid · cx-ferrofluid */
+.cx-ferrofluid { position: absolute; inset: 0; z-index: 0; overflow: hidden; background: #050407; touch-action: pan-y; }
+.cx-ferrofluid canvas { display: block; width: 100%; height: 100%; }
